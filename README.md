@@ -49,27 +49,55 @@
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
-─── ✦ ◆ ✦ ───
-
 ### † ─── [ PILARES TÉCNICOS & ARQUITECTURA ] ─── †
 
 <div align="left">
 
-#### † 01. NÚCLEO: PROGRAMACIÓN ORIENTADA A OBJETOS (JAVA)
+```java
+/**
+ * PILARES TÉCNICOS // Java POO + Ciberseguridad
+ */
+public class Mango extends Architect implements SecurityAuditor {
 
-Mi base de ingeniería se fundamenta en el rigor de la **POO en Java**, diseñando software modular, escalable, tipado y resistente a fallos:
+    // † NÚCLEO: Programación Orientada a Objetos en Java
+    String lenguaje = "Java";
+    String[] principios = { "Encapsulamiento", "Abstracción", "Herencia", "Polimorfismo" };
+    String[] arquitectura = { "SOLID", "Clean Code", "Separación de responsabilidades" };
+    String[] patrones = { "Factory", "Singleton", "Observer", "Strategy", "Decorator" };
 
-- **Principios Cardinales:** Encapsulamiento hermético, abstracción de modelos complejos, jerarquías de herencia limpias y polimorfismo dinámico.
-- **Arquitectura de Software:** Principios **SOLID**, separación de responsabilidades y patrones de diseño GoF (*Factory, Singleton, Observer, Strategy, Decorator*).
-- **Entorno JVM:** Gestión eficiente de memoria, manejo robusto de excepciones y concurrencia multihilo (*Threads, Concurrency Utilities*).
+    // † DISCIPLINA: Ciberseguridad & Análisis Ofensivo
+    String enfoque = "Security by Design";
+    String[] pentesting = {
+        "Reconocimiento", "Análisis de vulnerabilidades", "Pruebas de penetración"
+    };
+    String[] redes = { "Wireshark", "Nmap", "Inspección de paquetes", "Mapeo de topologías" };
+    String[] herramientas = { "Burp Suite", "Metasploit" };
 
-#### † 02. DISCIPLINA: CIBERSEGURIDAD & ANÁLISIS OFENSIVO
+    @Override
+    public void construir() {
+        // Software modular, escalable, tipado y resistente a fallos
+        aplicar(principios);
+        aplicar(patrones);
+        validarEntradas();   // Prevención de inyecciones
+        protegerBuffers();     // Saneamiento estricto
+        cifrar();              // Criptografía aplicada
+        auditarCodigo();       // Auditoría estática
+    }
 
-Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por diseño (*Security by Design*):
+    @Override
+    public void auditar() {
+        analizar("Redes", "Sistemas", "Aplicaciones Web");
+        ejecutarEn("Kali Linux", "Arch Linux", "Bash");
+        correrEnJVM("Memoria", "Excepciones");
+        aplicar("Threads", "Concurrency Utilities");
+        aprender("Seguridad Ofensiva", "Pentesting");
+    }
 
-- **Auditoría & Pentesting:** Reconocimiento de superficies de ataque, análisis de vulnerabilidades y pruebas de penetración.
-- **Seguridad de Redes:** Análisis de tráfico con Wireshark, inspección de paquetes, escaneo proactivo con Nmap y mapping de topologías.
-- **Desarrollo Seguro:** Prevención de inyecciones, saneamiento estricto de buffers, criptografía aplicada y auditoría estática de código.
+    public String objetivo() {
+        return "Red Team";
+    }
+}
+```
 
 </div>
 
@@ -92,60 +120,37 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 
 *Trayectoria en competencias de ciberseguridad y CTFs.*
 
-<div align="left">
-
-|          COMPETICIÓN | EDICIÓN | RESULTADO    |
-|          :--- | :---: | :---:     |
-|          **ANCI National Cybersecurity Exercise** | 2026 | ✦ **78.º puesto**    |
-|          **CyberVaras CTF** · Duoc UC | 2026 | ✦ **11.º puesto**    |
-|          **Llaitún CTF** | 2026 | ✦ **28.º puesto**    |
-
-</div>
+| COMPETICIÓN | EDICIÓN | RESULTADO |
+| :--- | :---: | :---: |
+| **ANCI National Cybersecurity Exercise** | 2026 | ✦ **78.º puesto** |
+| **CyberVaras CTF** · Duoc UC | 2026 | ✦ **11.º puesto** |
+| **Llaitún CTF** | 2026 | ✦ **28.º puesto** |
 
 <br/>
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
-
-─── ✦ ◆ ✦ ───
 
 ### † ─── [ ARSENAL & HERRAMIENTAS // DARK STACK ] ─── †
 
 #### † LENGUAJE NÚCLEO & ARQUITECTURA POO †
 
-![Java OOP](https://img.shields.io/badge/JAVA_OOP-6e0d14.svg?style=for-the-badge&logo=openjdk&logoColor=f2b8bd)
-![Clean Code](https://img.shields.io/badge/CLEAN_CODE-24242b.svg?style=for-the-badge&logo=codeforces&logoColor=b8b8c2)
-![Design Patterns](https://img.shields.io/badge/DESIGN_PATTERNS-3b1b2e.svg?style=for-the-badge&logo=codereview&logoColor=d9a7c7)
-![JVM](https://img.shields.io/badge/JVM_INTERNALS-3a3a42.svg?style=for-the-badge&logo=oracle&logoColor=d0d0d8)
-![Concurrency](https://img.shields.io/badge/CONCURRENCY-4a2f1f.svg?style=for-the-badge&logo=speedtest&logoColor=e0b89a)
+![Java OOP](https://img.shields.io/badge/JAVA_OOP-6e0d14.svg?style=for-the-badge&logo=openjdk&logoColor=f2b8bd) ![Clean Code](https://img.shields.io/badge/CLEAN_CODE-24242b.svg?style=for-the-badge&logo=codeforces&logoColor=b8b8c2) ![Design Patterns](https://img.shields.io/badge/DESIGN_PATTERNS-3b1b2e.svg?style=for-the-badge&logo=codereview&logoColor=d9a7c7) ![JVM](https://img.shields.io/badge/JVM_INTERNALS-3a3a42.svg?style=for-the-badge&logo=oracle&logoColor=d0d0d8) ![Concurrency](https://img.shields.io/badge/CONCURRENCY-4a2f1f.svg?style=for-the-badge&logo=speedtest&logoColor=e0b89a)
 
 #### † CIBERSEGURIDAD, HACKING ÉTICO & AUDITORÍA †
 
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-5c1018.svg?style=for-the-badge&logo=hackthebox&logoColor=f0a0a8)
-![Kali Linux](https://img.shields.io/badge/KALI_LINUX-2b3440.svg?style=for-the-badge&logo=kalilinux&logoColor=a9bdd6)
-![Wireshark](https://img.shields.io/badge/WIRESHARK-30343a.svg?style=for-the-badge&logo=wireshark&logoColor=c4ccd4)
-![Nmap](https://img.shields.io/badge/NMAP-4b1a2a.svg?style=for-the-badge&logo=target&logoColor=e3a9bd)
-![Burp Suite](https://img.shields.io/badge/BURP_SUITE-1f3a3d.svg?style=for-the-badge&logo=portswigger&logoColor=9fd0d4)
-![Metasploit](https://img.shields.io/badge/METASPLOIT-5a2412.svg?style=for-the-badge&logo=metasploit&logoColor=f0b294)
+![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-5c1018.svg?style=for-the-badge&logo=hackthebox&logoColor=f0a0a8) ![Kali Linux](https://img.shields.io/badge/KALI_LINUX-2b3440.svg?style=for-the-badge&logo=kalilinux&logoColor=a9bdd6) ![Wireshark](https://img.shields.io/badge/WIRESHARK-30343a.svg?style=for-the-badge&logo=wireshark&logoColor=c4ccd4) ![Nmap](https://img.shields.io/badge/NMAP-4b1a2a.svg?style=for-the-badge&logo=target&logoColor=e3a9bd) ![Burp Suite](https://img.shields.io/badge/BURP_SUITE-1f3a3d.svg?style=for-the-badge&logo=portswigger&logoColor=9fd0d4) ![Metasploit](https://img.shields.io/badge/METASPLOIT-5a2412.svg?style=for-the-badge&logo=metasploit&logoColor=f0b294)
 
 #### † SISTEMAS, INFRAESTRUCTURA & AUTOMATIZACIÓN †
 
-![Linux](https://img.shields.io/badge/LINUX_KERNEL-1e2436.svg?style=for-the-badge&logo=linux&logoColor=a8b4e0)
-![Bash](https://img.shields.io/badge/BASH_SCRIPTING-421820.svg?style=for-the-badge&logo=gnubash&logoColor=e0a6b2)
-![Python](https://img.shields.io/badge/PYTHON-1f362c.svg?style=for-the-badge&logo=python&logoColor=a5d6bf)
-![Git](https://img.shields.io/badge/GIT_FORTRESS-3b2a22.svg?style=for-the-badge&logo=git&logoColor=d8b8a5)
-![Networking](https://img.shields.io/badge/NETWORKING-25313d.svg?style=for-the-badge&logo=cisco&logoColor=a9c1d6)
+![Linux](https://img.shields.io/badge/LINUX_KERNEL-1e2436.svg?style=for-the-badge&logo=linux&logoColor=a8b4e0) ![Bash](https://img.shields.io/badge/BASH_SCRIPTING-421820.svg?style=for-the-badge&logo=gnubash&logoColor=e0a6b2) ![Python](https://img.shields.io/badge/PYTHON-1f362c.svg?style=for-the-badge&logo=python&logoColor=a5d6bf) ![Git](https://img.shields.io/badge/GIT_FORTRESS-3b2a22.svg?style=for-the-badge&logo=git&logoColor=d8b8a5) ![Networking](https://img.shields.io/badge/NETWORKING-25313d.svg?style=for-the-badge&logo=cisco&logoColor=a9c1d6)
 
 <br/>
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
-</div>
-
 <br/>
 
 ### † ─── [ TELEMETRÍA // RECON STATS ] ─── †
-
-─── ✦ ◆ ✦ ───
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0kmango&layout=compact&langs_count=8&theme=transparent&bg_color=0d0d10&title_color=d7263d&text_color=b8b8c2&border_color=3d1016&hide_border=false&cache_seconds=1800" alt="0kMango Top Languages" />
 
@@ -156,8 +161,6 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 <br/>
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
-
-─── ✦ ◆ ✦ ───
 
 ### † ─── [ TRANSMISIÓN & CONTACTO // ROOT TERMINAL ] ─── †
 
