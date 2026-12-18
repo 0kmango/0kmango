@@ -14,9 +14,9 @@
 
 <br/>
 
-**† 0kMango · 𝕯𝖊𝖆𝖙𝖍 𝕹𝖔𝖙𝖊 𝕰𝖉𝖎𝖙𝖎𝖔𝖓 · 0kMango †**
+**† 0kMango · 𝕯𝖊𝖆𝖙𝖍 𝕹𝖔𝖙𝖊 𝕰𝖉𝖎𝖙𝖎𝖔𝖓 †**
 
-† *human world · shinigami edition* †
+† *shinigami edition* †
 
 <br/>
 
@@ -47,7 +47,7 @@
 † CORE LANGUAGE : Java (JVM Ecosystem)
 † SPECIALTY     : Ciberseguridad Ofensiva & Defensiva, Pentesting, Hardening
 † ENVIRONMENT   : Linux (Kali Linux / Arch)
-† AESTHETIC     : Death Note · negro, gris y rojo carmesí · sofisticado
+† AESTHETIC     : Death Note 
 ```
 
 </div>
@@ -92,25 +92,6 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 | [**MangoRed**](https://github.com/0kmango/MangoRed) | Monitor Doméstico de Red Local para Linux y Windows | `Python / JavaScript` `Seguridad` `Redes` | ✦ **Activo** |
 | [**TeqRuta**](https://github.com/0kmango/TeqRuta-Project-and-API) | Proyecto Semestral: aplicación y API | `Kotlin` `Python` `HTML` `Docker` | ✓ **Terminado** |
 
-<br/>
-
-```text
-† ─────────────────────────────────────────────────────────── †
-
-           ██████╗  ██╗  ██╗ ███╗   ███╗  █████╗  ███╗   ██╗  ██████╗   ██████╗
-          ██╔═████╗ ██║ ██╔╝ ████╗ ████║ ██╔══██╗ ████╗  ██║ ██╔════╝  ██╔═══██╗
-          ██║██╔██║ █████╔╝  ██╔████╔██║ ███████║ ██╔██╗ ██║ ██║  ███╗ ██║   ██║
-          ████╔╝██║ ██╔═██╗  ██║╚██╔╝██║ ██╔══██║ ██║╚██╗██║ ██║   ██║ ██║   ██║
-          ╚██████╔╝ ██║  ██╗ ██║ ╚═╝ ██║ ██║  ██║ ██║ ╚████║ ╚██████╔╝ ╚██████╔╝
-           ╚═════╝  ╚═╝  ╚═╝ ╚═╝     ╚═╝ ╚═╝  ╚═╝ ╚═╝  ╚═══╝  ╚═════╝   ╚═════╝
-
-        ✦  D E A T H   N O T E   //   0 k M a n g o  ✦
-              †  escrito en las sombras  †
-
-† ─────────────────────────────────────────────────────────── †
-```
-
-<br/>
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
@@ -122,7 +103,7 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 
 | COMPETICIÓN | EDICIÓN | RESULTADO |
 | :--- | :---: | :---: |
-| **ANCI National Cybersecurity Exercise** | 2026 | ✦ **78.º puesto** de 600+ participantes · **Top 13%** |
+| **ANCI National Cybersecurity Exercise** | 2026 | ✦ **78.º puesto** |
 | **CyberVaras CTF** · Duoc UC | 2026 | ✦ **11.º puesto** |
 | **Llaitún CTF** | 2026 | ✦ **28.º puesto** |
 
@@ -178,7 +159,7 @@ import security.defense.VulnerabilityScanner;
 import architecture.oop.CleanArchitecture;
 
 /**
- * † 0kMango // Autonomous Sentinel Daemon — Death Note Edition †
+ * † 0kMango // Death Note Edition †
  * Base: Object-Oriented Architecture & Security Analysis
  */
 public final class Mango extends Architect implements ExploitAuditor {
@@ -188,7 +169,7 @@ public final class Mango extends Architect implements ExploitAuditor {
     private final String baseParadigm = "POO (Object-Oriented Programming)";
     private final String language     = "Java";
     private final String domain       = "Cybersecurity";
-    private final String aesthetic    = "† Death Note · negro, gris y rojo carmesí · sofisticado";
+    private final String aesthetic    = "† Death Note · negro, gris y rojo carmesí";
 
     public Mango() {
         super(SecurityLevel.MAXIMUM);
@@ -254,6 +235,6 @@ public final class Mango extends Architect implements ExploitAuditor {
 
 <br/><br/>
 
-† *0kMango · escrito en las sombras, entre negro, gris y rojo carmesí* †
+† *0kMango* †
 
 </div>
