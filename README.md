@@ -141,10 +141,6 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 
 </div>
 
-<br/>
-
-<img src="assets/divider.svg" alt="divider" width="100%"/>
-
 ### † ─── [ TELEMETRÍA // RECON STATS ] ─── †
 
 ─── ✦ ◆ ✦ ───
