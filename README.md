@@ -16,8 +16,6 @@
 
 **† 0kMango · 𝕯𝖊𝖆𝖙𝖍 𝕹𝖔𝖙𝖊 𝕰𝖉𝖎𝖙𝖎𝖔𝖓 †**
 
-† *shinigami edition* †
-
 <br/>
 
 <a href="https://github.com/0kmango?tab=followers">
