@@ -10,10 +10,6 @@
 
 <br/>
 
-─── ✦ ◆ ✦ ───
-
-<br/>
-
 **† 0kMango · 𝕯𝖊𝖆𝖙𝖍 𝕹𝖔𝖙𝖊 𝕰𝖉𝖎𝖙𝖎𝖔𝖓 †**
 
 <br/>
@@ -38,12 +34,11 @@
 > *"The human whose name is written in this note shall die."* †
 
 ```text
-[CONFIDENTIAL // CLASSIFIED DOSSIER — DEATH NOTE EDITION]
-† CODENAME      : 0kMango
+[CONFIDENTIAL // DEATH NOTE EDITION]
 † IDENTITY      : 0kmango
 † ARCHITECTURE  : Programación Orientada a Objetos (POO)
 † CORE LANGUAGE : Java (JVM Ecosystem)
-† SPECIALTY     : Ciberseguridad Ofensiva & Defensiva, Pentesting, Hardening
+† SPECIALTY     : Ciberseguridad Ofensiva & Defensiva, Pentesting
 † ENVIRONMENT   : Linux (Kali Linux / Arch)
 † AESTHETIC     : Death Note 
 ```
@@ -143,57 +138,6 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 <br/>
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
-
-─── ✦ ◆ ✦ ───
-
-### † ─── [ EL DEMONIO DEL SISTEMA // Mango.java ] ─── †
-
-<div align="left">
-
-```java
-package human.world;
-
-import security.defense.VulnerabilityScanner;
-import architecture.oop.CleanArchitecture;
-
-/**
- * † 0kMango // Death Note Edition †
- * Base: Object-Oriented Architecture & Security Analysis
- */
-public final class Mango extends Architect implements ExploitAuditor {
-
-    private final String alias        = "0kMango";
-    private final String operative    = "0kmango";
-    private final String baseParadigm = "POO (Object-Oriented Programming)";
-    private final String language     = "Java";
-    private final String domain       = "Cybersecurity";
-    private final String aesthetic    = "† Death Note · negro, gris y rojo carmesí";
-
-    public Mango() {
-        super(SecurityLevel.MAXIMUM);
-        initializeSubsystems();
-    }
-
-    @Override
-    public void executeLifeCycle() {
-        while (isAlive()) {
-            // † POO: Fortalecer estructura y modularidad
-            CleanArchitecture.enforceSOLIDPrinciples();
-
-            // † Ciberseguridad: Escaneo e inspección continua
-            VulnerabilityScanner.auditNetworkPerimeter();
-
-            // † Resiliencia en las sombras (desde el mundo humano)
-            sleepInDarkness(Interval.CONSTANT);
-        }
-    }
-
-    public static void main(String... args) {
-        System.out.println("† [0kMango] SYSTEM ONLINE: DEATH NOTE MODE — HUMAN WORLD †");
-        new Mango().executeLifeCycle();
-    }
-}
-```
 
 </div>
 
