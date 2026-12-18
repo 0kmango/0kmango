@@ -23,7 +23,7 @@
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
-`[ ALIAS: 0kmango ]` • `[ BASE: JAVA POO ]` • `[ DOMAIN: CYBERSECURITY ]` • `[ STATUS: ACTIVE ]` • `[ THEME: † DEATH NOTE ]`
+`[ ALIAS: 0kmango ]` • `[ BASE: JAVA POO ]` • `[ DOMAIN: CYBERSECURITY ]` • `[ STATUS: ACTIVE ]`
 
 <br/>
 
