@@ -141,6 +141,8 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 
 </div>
 
+<br/>
+
 ### † ─── [ TELEMETRÍA // RECON STATS ] ─── †
 
 ─── ✦ ◆ ✦ ───
