@@ -27,8 +27,6 @@
 
 <br/>
 
-### † ─── [ DOSSIER // MANIFIESTO DEL SISTEMA ] ─── †
-
 <div align="left">
 
 > *"The human whose name is written in this note shall die."* †
@@ -105,7 +103,7 @@ public class Mango extends Architect implements SecurityAuditor {
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
-### † ─── [ PROYECTOS // SISTEMA EN OPERACIÓN ] ─── †
+### † ─── [ PROYECTOS ] ─── †
 
 | PROYECTO | DESCRIPCIÓN | STACK | ESTADO |
 | :--- | :--- | :--- | :---: |
@@ -116,7 +114,7 @@ public class Mango extends Architect implements SecurityAuditor {
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
-### † ─── [ COMPETITIONS & TRACK RECORD ] ─── †
+### † ─── [ TRAYECTORIA ] ─── †
 
 *Trayectoria en competencias de ciberseguridad y CTFs.*
 
@@ -130,7 +128,7 @@ public class Mango extends Architect implements SecurityAuditor {
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
-### † ─── [ ARSENAL & HERRAMIENTAS // DARK STACK ] ─── †
+### † ─── [ ARSENAL & HERRAMIENTAS ] ─── †
 
 #### † LENGUAJE NÚCLEO & ARQUITECTURA POO †
 
@@ -162,7 +160,7 @@ public class Mango extends Architect implements SecurityAuditor {
 
 <img src="assets/divider.svg" alt="divider" width="100%"/>
 
-### † ─── [ TRANSMISIÓN & CONTACTO // ROOT TERMINAL ] ─── †
+### † ─── [ TRANSMISIÓN & CONTACTO ] ─── †
 
 *« Las conexiones seguras no dejan rastro. Para comunicaciones directas o intercambio de llaves: »* †
 
