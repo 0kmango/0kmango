@@ -99,11 +99,11 @@ Auditoría y fortificación de sistemas mediante una mentalidad de seguridad por
 
 <div align="left">
 
-| COMPETICIÓN | EDICIÓN | RESULTADO |
-| :--- | :---: | :---: |
-| **ANCI National Cybersecurity Exercise** | 2026 | ✦ **78.º puesto** |
-| **CyberVaras CTF** · Duoc UC | 2026 | ✦ **11.º puesto** |
-| **Llaitún CTF** | 2026 | ✦ **28.º puesto** |
+|          COMPETICIÓN | EDICIÓN | RESULTADO    |
+|          :--- | :---: | :---:     |
+|          **ANCI National Cybersecurity Exercise** | 2026 | ✦ **78.º puesto**    |
+|          **CyberVaras CTF** · Duoc UC | 2026 | ✦ **11.º puesto**    |
+|          **Llaitún CTF** | 2026 | ✦ **28.º puesto**    |
 
 </div>
 
