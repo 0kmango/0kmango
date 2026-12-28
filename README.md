@@ -150,7 +150,7 @@ public class Mango extends Architect implements SecurityAuditor {
 
 ### † ─── [ TELEMETRÍA // RECON STATS ] ─── †
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0kmango&layout=compact&langs_count=8&theme=transparent&bg_color=0d0d10&title_color=d7263d&text_color=b8b8c2&border_color=3d1016&hide_border=false&cache_seconds=1800" alt="0kMango Top Languages" />
+<img src="assets/top-langs.svg" alt="0kMango Top Languages" />
 
 <br/>
 

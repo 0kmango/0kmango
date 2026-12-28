@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="390" viewBox="0 0 495 390" role="img" aria-label="0kMango Top Languages">
+  <style>
+    .title { font: 700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #d7263d; letter-spacing: 1.2px; }
+    .name { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #b8b8c2; }
+    .pct { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #b8b8c2; }
+    .sub { font: 500 10px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #6f6f7a; letter-spacing: 0.6px; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="389" rx="10" fill="#0d0d10" stroke="#3d1016" stroke-width="1"/>
+  <line x1="14" y1="1.25" x2="481" y2="1" stroke="#d7263d" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="247.5" y="30" text-anchor="middle" class="title">† 0kmango · TOP LANGUAGES †</text>
+  <text x="25" y="49" class="sub">BYTES PER LANGUAGE // PUBLIC REPOS</text>
+  <line x1="25" y1="56" x2="470" y2="56" stroke="#3d1016" stroke-width="1"/>
+  <text x="25" y="85" class="name">Python</text>
+  <text x="470" y="85" text-anchor="end" class="pct">66.79%</text>
+  <rect x="25" y="92" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="92" width="297.23" height="7" rx="3.5" fill="#d7263d"/>
+  <text x="25" y="123" class="name">Kotlin</text>
+  <text x="470" y="123" text-anchor="end" class="pct">19.63%</text>
+  <rect x="25" y="130" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="130" width="87.37" height="7" rx="3.5" fill="#b31b30"/>
+  <text x="25" y="161" class="name">HTML</text>
+  <text x="470" y="161" text-anchor="end" class="pct">6.06%</text>
+  <rect x="25" y="168" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="168" width="26.95" height="7" rx="3.5" fill="#8b0000"/>
+  <text x="25" y="199" class="name">JavaScript</text>
+  <text x="470" y="199" text-anchor="end" class="pct">4.44%</text>
+  <rect x="25" y="206" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="206" width="19.75" height="7" rx="3.5" fill="#7a0d14"/>
+  <text x="25" y="237" class="name">CSS</text>
+  <text x="470" y="237" text-anchor="end" class="pct">1.53%</text>
+  <rect x="25" y="244" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="244" width="6.80" height="7" rx="3.5" fill="#6e0d14"/>
+  <text x="25" y="275" class="name">Shell</text>
+  <text x="470" y="275" text-anchor="end" class="pct">0.60%</text>
+  <rect x="25" y="282" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="282" width="2.68" height="7" rx="3.5" fill="#5c1018"/>
+  <text x="25" y="313" class="name">Makefile</text>
+  <text x="470" y="313" text-anchor="end" class="pct">0.34%</text>
+  <rect x="25" y="320" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="320" width="2.00" height="7" rx="3.5" fill="#4b1a2a"/>
+  <text x="25" y="351" class="name">Batchfile</text>
+  <text x="470" y="351" text-anchor="end" class="pct">0.33%</text>
+  <rect x="25" y="358" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
+  <rect x="25" y="358" width="2.00" height="7" rx="3.5" fill="#3b1b2e"/>
+  <text x="470" y="381" text-anchor="end" class="sub">TOTAL 1,652,357 BYTES</text>
+</svg>
