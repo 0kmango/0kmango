@@ -27,9 +27,9 @@
 
 <br/>
 
-<div align="left">
-
 ### † ─── [ PILARES TÉCNICOS ] ─── †
+
+<div align="left">
 
 > *"The human whose name is written in this note shall die."* †
 
