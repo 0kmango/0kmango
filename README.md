@@ -29,72 +29,22 @@
 
 <div align="left">
 
+### † ─── [ PILARES TÉCNICOS ] ─── †
+
 > *"The human whose name is written in this note shall die."* †
 
 ```text
-[CONFIDENTIAL // DEATH NOTE EDITION]
-† IDENTITY      : 0kmango
-† ARCHITECTURE  : Programación Orientada a Objetos (POO)
-† CORE LANGUAGE : Java (JVM Ecosystem)
-† SPECIALTY     : Ciberseguridad Ofensiva & Defensiva, Pentesting
-† ENVIRONMENT   : Linux (Kali Linux / Arch)
-† AESTHETIC     : Death Note 
-```
-
-</div>
-
-<br/>
-
-<img src="assets/divider.svg" alt="divider" width="100%"/>
-
-### † ─── [ PILARES TÉCNICOS & ARQUITECTURA ] ─── †
-
-<div align="left">
-
-```java
-/**
- * PILARES TÉCNICOS // Java POO + Ciberseguridad
- */
-public class Mango extends Architect implements SecurityAuditor {
-
-    // † NÚCLEO: Programación Orientada a Objetos en Java
-    String lenguaje = "Java";
-    String[] principios = { "Encapsulamiento", "Abstracción", "Herencia", "Polimorfismo" };
-    String[] arquitectura = { "SOLID", "Clean Code", "Separación de responsabilidades" };
-    String[] patrones = { "Factory", "Singleton", "Observer", "Strategy", "Decorator" };
-
-    // † DISCIPLINA: Ciberseguridad & Análisis Ofensivo
-    String enfoque = "Security by Design";
-    String[] pentesting = {
-        "Reconocimiento", "Análisis de vulnerabilidades", "Pruebas de penetración"
-    };
-    String[] redes = { "Wireshark", "Nmap", "Inspección de paquetes", "Mapeo de topologías" };
-    String[] herramientas = { "Burp Suite", "Metasploit" };
-
-    @Override
-    public void construir() {
-        // Software modular, escalable, tipado y resistente a fallos
-        aplicar(principios);
-        aplicar(patrones);
-        validarEntradas();   // Prevención de inyecciones
-        protegerBuffers();     // Saneamiento estricto
-        cifrar();              // Criptografía aplicada
-        auditarCodigo();       // Auditoría estática
-    }
-
-    @Override
-    public void auditar() {
-        analizar("Redes", "Sistemas", "Aplicaciones Web");
-        ejecutarEn("Kali Linux", "Arch Linux", "Bash");
-        correrEnJVM("Memoria", "Excepciones");
-        aplicar("Threads", "Concurrency Utilities");
-        aprender("Seguridad Ofensiva", "Pentesting");
-    }
-
-    public String objetivo() {
-        return "Red Team";
-    }
-}
+[PILARES TÉCNICOS // DEATH NOTE EDITION]
+† NÚCLEO         : Programación Orientada a Objetos (POO)
+† CORE LANGUAGE  : Java (JVM Ecosystem)
+† PRINCIPIOS     : Encapsulamiento · Abstracción · Herencia · Polimorfismo
+† ARQUITECTURA   : SOLID · Clean Code · Separación de responsabilidades
+† PATRONES       : Factory · Singleton · Observer · Strategy · Decorator
+† DISCIPLINA     : Ciberseguridad Ofensiva & Defensiva, Pentesting
+† ENFOQUE        : Security by Design
+† HERRAMIENTAS   : Wireshark · Nmap · Burp Suite · Metasploit
+† ENVIRONMENT    : Linux (Kali Linux / Arch)
+† OBJETIVO       : Red Team
 ```
 
 </div>

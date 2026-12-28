@@ -19,7 +19,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 API = "https://api.github.com"
 OUT = os.environ.get("OUT_FILE", "assets/top-langs.svg")
 
-MAX_LANGS = 8
+MAX_LANGS = 4
 EXCLUDED_LANGS: set[str] = set()
 EXCLUDED_REPOS: set[str] = set()
 
