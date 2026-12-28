@@ -11,29 +11,29 @@
   <text x="25" y="49" class="sub">BYTES PER LANGUAGE // PUBLIC REPOS</text>
   <line x1="25" y1="56" x2="470" y2="56" stroke="#3d1016" stroke-width="1"/>
   <text x="25" y="85" class="name">Python</text>
-  <text x="470" y="85" text-anchor="end" class="pct">66.79%</text>
+  <text x="470" y="85" text-anchor="end" class="pct">66.91%</text>
   <rect x="25" y="92" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
-  <rect x="25" y="92" width="297.23" height="7" rx="3.5" fill="#d7263d"/>
+  <rect x="25" y="92" width="297.76" height="7" rx="3.5" fill="#d7263d"/>
   <text x="25" y="123" class="name">Kotlin</text>
-  <text x="470" y="123" text-anchor="end" class="pct">19.63%</text>
+  <text x="470" y="123" text-anchor="end" class="pct">19.56%</text>
   <rect x="25" y="130" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
-  <rect x="25" y="130" width="87.37" height="7" rx="3.5" fill="#b31b30"/>
+  <rect x="25" y="130" width="87.05" height="7" rx="3.5" fill="#b31b30"/>
   <text x="25" y="161" class="name">HTML</text>
-  <text x="470" y="161" text-anchor="end" class="pct">6.06%</text>
+  <text x="470" y="161" text-anchor="end" class="pct">6.03%</text>
   <rect x="25" y="168" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
-  <rect x="25" y="168" width="26.95" height="7" rx="3.5" fill="#8b0000"/>
+  <rect x="25" y="168" width="26.86" height="7" rx="3.5" fill="#8b0000"/>
   <text x="25" y="199" class="name">JavaScript</text>
-  <text x="470" y="199" text-anchor="end" class="pct">4.44%</text>
+  <text x="470" y="199" text-anchor="end" class="pct">4.42%</text>
   <rect x="25" y="206" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
-  <rect x="25" y="206" width="19.75" height="7" rx="3.5" fill="#7a0d14"/>
+  <rect x="25" y="206" width="19.68" height="7" rx="3.5" fill="#7a0d14"/>
   <text x="25" y="237" class="name">CSS</text>
-  <text x="470" y="237" text-anchor="end" class="pct">1.53%</text>
+  <text x="470" y="237" text-anchor="end" class="pct">1.52%</text>
   <rect x="25" y="244" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
-  <rect x="25" y="244" width="6.80" height="7" rx="3.5" fill="#6e0d14"/>
+  <rect x="25" y="244" width="6.77" height="7" rx="3.5" fill="#6e0d14"/>
   <text x="25" y="275" class="name">Shell</text>
   <text x="470" y="275" text-anchor="end" class="pct">0.60%</text>
   <rect x="25" y="282" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
-  <rect x="25" y="282" width="2.68" height="7" rx="3.5" fill="#5c1018"/>
+  <rect x="25" y="282" width="2.67" height="7" rx="3.5" fill="#5c1018"/>
   <text x="25" y="313" class="name">Makefile</text>
   <text x="470" y="313" text-anchor="end" class="pct">0.34%</text>
   <rect x="25" y="320" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
@@ -42,5 +42,5 @@
   <text x="470" y="351" text-anchor="end" class="pct">0.33%</text>
   <rect x="25" y="358" width="445" height="7" rx="3.5" fill="#1a1a1f"/>
   <rect x="25" y="358" width="2.00" height="7" rx="3.5" fill="#3b1b2e"/>
-  <text x="470" y="381" text-anchor="end" class="sub">TOTAL 1,652,357 BYTES</text>
+  <text x="470" y="381" text-anchor="end" class="sub">TOTAL 1,658,297 BYTES</text>
 </svg>
